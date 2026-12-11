@@ -1,6 +1,8 @@
-# 栈讯
+# 栈讯 · AI coding 项目的技术选型与架构评审
 
-栈讯是一套面向小团队的 AI 技术咨询工作台。客户提交目标、预算、团队能力和工期，系统据此比较技术路线并生成带有资料引用的报告。免费咨询给出通用建议，付费流程针对项目约束生成方案，待管理员审核后交付。客户可以补充需求、查看进度并联系管理员。
+小团队在 AI coding（AI 辅助编程）项目动工前，可以用栈讯比较技术路线。提交目标、预算、团队能力和工期后，工作台根据这些约束生成带资料引用的方案。免费咨询提供通用建议，付费流程由管理员审核后交付。客户可以补充需求、查看进度并联系管理员。
+
+Zhanxun helps teams plan AI coding projects. It compares technology choices against budget, staffing and schedule constraints, then produces an architecture proposal with references.
 
 ## 架构与数据流
 
